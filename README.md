@@ -1,3 +1,5 @@
+
+
 # Project: Amazon Fine Food Reviews Sentiment Analysis with Recurrent Neural Network
 
 
@@ -36,7 +38,7 @@ The code is provided in the `Amazon Fine Food Reviews.ipynb` notebook file. You 
 
 ### Run
 
-To quickly train the model, we highly recommend to run the Notebook with GPUs using FloydHub](https://www.floydhub.com) or AWS or another platform.
+To quickly train the model, we highly recommend to run the Notebook with GPUs using [FloydHub](https://www.floydhub.com) or AWS or another platform.
 
 If you don't have access to GPUs, you can always run this Notebook on your local machine but it might take 6/8 hours to train the model.
 
